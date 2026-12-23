@@ -16,6 +16,7 @@ $spacing-unit:     30px !default;
 $text-color:       #000000 !default; // past colors: 001e02, 040c46
 $background-color: #ffffff !default; //past colors: f9fdfe #f1faff, #f3f9fc, fbf9e7, 004b05
 $brand-color:      #002466 !default; //past colors: ff9292, ff9d5c
+$brand-color-dark-mode: #8ab4f8 !default; // the navy above is unreadable on black
 
 $grey-color:       #828282 !default;
 $grey-color-light: lighten($grey-color, 40%) !default;
@@ -50,6 +51,7 @@ $left-offset:      22% !default; // off-center content
 // Import partials.
 @import
   "minima/fonts",
+  "minima/theme",
   "minima/base",
   "minima/layout",
   "minima/syntax-highlighting",

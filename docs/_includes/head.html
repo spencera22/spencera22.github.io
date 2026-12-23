@@ -5,6 +5,8 @@
   {%- seo -%}
   {%- comment -%} ?v= changes every build, so browsers don't pair new pages with a cached old stylesheet or script. {%- endcomment -%}
   {%- assign asset_version = site.time | date: "%s" %}
+  {%- comment -%} Not deferred: the theme has to be set before the page paints, or dark mode flashes white. {%- endcomment %}
+  <script src="{{ '/assets/js/theme.js' | relative_url }}?v={{ asset_version }}"></script>
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}?v={{ asset_version }}">
   {%- feed_meta -%}
   {%- if jekyll.environment == 'production' and site.google_analytics -%}

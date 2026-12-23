@@ -1,0 +1,20 @@
+/**
+ * Light and dark colors. assets/js/theme.js sets data-theme on <html>.
+ */
+:root {
+  --text-color: #{$text-color};
+  --background-color: #{$background-color};
+  --brand-color: #{$brand-color};
+  --menu-icon-color: #{$grey-color-dark};
+}
+
+[data-theme="dark"] {
+  --text-color: #{$background-color};
+  --background-color: #{$text-color};
+  --brand-color: #{$brand-color-dark-mode};
+  --menu-icon-color: #{$background-color};
+
+  // Code blocks and tables keep their light backgrounds, so keep dark text on them
+  pre, code { color: $text-color; }
+  table { background-color: $background-color; }
+}
